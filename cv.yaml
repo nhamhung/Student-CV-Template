@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+# Fictional example: replace every sample detail with your own information.
+cv:
+  name: Your Name
+  location: City, Country
+  email: student@example.com
+  # Optional: add your own international phone number.
+  # phone: "+1 202-555-0100"
+  sections:
+    profile:
+      - "Engineering student interested in embedded systems and automation, with experience building hardware prototypes and writing software."
+    education:
+      - institution: Example School
+        area: Specialized Programme in Physics
+        start_date: 2023-09
+        end_date: 2026-06
+        location: City, Country
+        highlights:
+          - "**Academic results:** Add your GPA and grading scale."
+          - "**Relevant coursework:** Physics, mathematics, and computer science."
+    honors_and_awards:
+      - name: First Prize, Example Science Competition
+        date: 2025
+        highlights:
+          - "Describe the competition level, selection criteria, or verified ranking."
+      - name: Example Academic Scholarship
+        date: 2024
+        highlights:
+          - "Name the awarding organization and explain the basis for selection."
+    engineering_projects:
+      - name: Environmental Monitoring Device (Independent Project)
+        date: 2025
+        highlights:
+          - "Built a microcontroller-based prototype to record temperature and humidity."
+          - "Wrote firmware to read sensor data and tested the prototype under different conditions."
+          - "**Project link:** [Project documentation](https://example.com/project)"
+      - name: Data Analysis Script (Independent Project)
+        date: 2024
+        highlights:
+          - "Created a Python script to process experimental measurements and visualize results."
+          - "Replace these examples with the tools, methods, and outcomes of your own projects."
+    leadership_and_community_engagement:
+      - company: Example Science Club
+        position: Workshop Organizer
+        location: City, Country
+        date: 2025
+        highlights:
+          - "Organized introductory electronics workshops and helped participants build simple circuits."
+          - "Add verified details such as participant numbers, frequency, or your specific responsibilities."
+    extracurricular_activities:
+      - company: Example Robotics Club
+        position: Member
+        start_date: 2024
+        end_date: 2025
+        highlights:
+          - "Collaborated on a small robotics project and documented testing results."
+    technical_skills:
+      - label: Programming
+        details: "Python, C++ (examples; list only languages you use)."
+      - label: Electronics and Hardware
+        details: "Circuit assembly, soldering, hardware debugging (examples)."
+      - label: Software and Engineering Tools
+        details: "Linux, Git, Arduino IDE (examples; name your actual tools)."
+      - label: Technical Interests
+        details: "Robotics, automation, embedded systems, and hardware–software integration."
+design:
+  theme: engineeringclassic
+  page:
+    show_top_note: false
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.55in
+    right_margin: 0.55in
+  typography:
+    font_family: Arial
+    alignment: left
+    line_spacing: 0.65em
+    font_size:
+      body: 10pt
+      name: 30pt
+      section_titles: 1.4em
+  header:
+    alignment: center
+    space_below_name: 0.4cm
+    space_below_connections: 0.4cm
+    connections:
+      phone_number_format: international
+  section_titles:
+    space_above: 0.45cm
+    space_below: 0.25cm
+  sections:
+    space_between_regular_entries: 1em
+  entries:
+    date_and_location_width: 4.15cm
+    allow_page_break: false
+    highlights:
+      space_above: 0.1cm
+      space_between_items: 0.12cm
+  templates:
+    education_entry:
+      main_column: "**INSTITUTION**\n*AREA* -- LOCATION\nSUMMARY\nHIGHLIGHTS"
+    experience_entry:
+      main_column: "**POSITION, COMPANY** -- LOCATION\nSUMMARY\nHIGHLIGHTS"

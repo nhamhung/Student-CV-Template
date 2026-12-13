@@ -1,0 +1,109 @@
+# Technical Student CV Template
+
+A RenderCV template for technical students applying to university programmes,
+scholarships, internships, or research opportunities. Edit one YAML file to generate
+a selectable-text PDF with a centered header, consistent entry headings, and
+separate lines for the school and programme.
+
+All names, institutions, achievements, projects, dates, and skills in `cv.yaml`
+are fictional examples or placeholders. Replace them before submitting a CV.
+
+## Quick start
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then:
+
+```bash
+git clone https://github.com/nhamhung/technical-student-cv-template.git
+cd technical-student-cv-template
+uv sync
+uv run rendercv render cv.yaml \
+  --output-folder build \
+  --dont-generate-markdown \
+  --dont-generate-html \
+  --dont-generate-png
+```
+
+The example PDF is `build/Your_Name_CV.pdf`. After changing `cv.name`, the PDF filename
+changes to match the name. Python 3.12 is selected by `.python-version`;
+RenderCV 2.8 and its full rendering dependencies are declared in `pyproject.toml`.
+The first build may need internet access to download rendering resources.
+
+Without uv, use Python 3.12 or newer:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install .
+rendercv render cv.yaml --output-folder build \
+  --dont-generate-markdown --dont-generate-html --dont-generate-png
+```
+
+On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell instead.
+
+## Personalize the content
+
+- Set your name, city, and email under `cv`. A phone field is optional.
+- Replace the education entry and its academic results.
+- Write award titles as **Result, Competition**; use the scholarship's name for scholarships.
+- Describe projects using what you built, the tools you used, and the verified result.
+- Format activity entries using `position` and `company`; the template displays both in bold.
+- List specific languages, instruments, development boards, and software you actually use.
+- Delete sections and bullets that do not apply. Do not keep fictional achievements.
+- Replace the example project URL with your own link, or remove the link bullet.
+
+Entries appear in the order they are written. Prefer recent activities first,
+while giving your strongest relevant achievements prominence.
+
+## Adjust the layout
+
+The `design` block controls the appearance:
+
+| Setting | Purpose |
+| --- | --- |
+| `page` | Margins, paper size, and visibility of the top note |
+| `typography` | Font, alignment, line spacing, and font sizes |
+| `header.alignment` | Centered name and contact details |
+| `section_titles` | Space above and below section headings |
+| `sections.space_between_regular_entries` | Space between activities and awards |
+| `entries.highlights` | Bullet spacing |
+| `templates.education_entry` | Bold school name, italic programme, regular location |
+| `templates.experience_entry` | Bold role and organization, regular location |
+
+The default paper size is US Letter. Set `design.page.size: a4` to use A4.
+If Arial is unavailable on your machine, choose an installed font or the theme's
+default by removing `font_family`.
+
+Entries are kept together with `allow_page_break: false`, which can leave blank
+space at the bottom of a page. Shorten long entries or adjust spacing after
+reviewing the generated PDF. Content length determines the page count; aim for
+readable text rather than shrinking the font to force a page limit.
+
+The education template uses `AREA` directly because this example has no degree.
+For a university degree, add a `degree` field and adapt the template to display it.
+
+## Build on GitHub
+
+The included Actions workflow builds the PDF on changes to the template or build
+configuration, on pull requests, or when run manually. Open **Actions → Build CV
+PDF → a successful run → Artifacts → student-cv** to download the PDF.
+
+The workflow uploads an artifact; it does not publish a GitHub Release. Artifacts
+expire after seven days. Generated PDFs, Typst files under `build/`, and local
+virtual environments are excluded from Git.
+
+## Sharing your own copy
+
+This repository starts private. To distribute a reusable template, first replace
+any personal content you have added and review the Git history and build artifacts.
+If you make a public copy later, GitHub's template-repository setting can let
+students create independent copies. Private repository access remains limited
+to invited collaborators.
+
+## Origin and license
+
+Adapted from the layout of [the original CV project](https://github.com/tuanthanhnguyen/CV).
+The original personal CV content and Git history are not included.
+Rendering is provided by [RenderCV](https://github.com/rendercv/rendercv).
+
+The template files in this repository are available under the [MIT License](LICENSE).
+RenderCV and other dependencies retain their own licenses.

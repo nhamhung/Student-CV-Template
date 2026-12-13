@@ -1,0 +1,43 @@
+name: Build CV PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - cv.yaml
+      - pyproject.toml
+      - .github/workflows/build-pdf.yml
+  pull_request:
+    paths:
+      - cv.yaml
+      - pyproject.toml
+      - .github/workflows/build-pdf.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install .
+      - name: Render PDF
+        run: >-
+          rendercv render cv.yaml
+          --output-folder build
+          --dont-generate-markdown
+          --dont-generate-html
+          --dont-generate-png
+      - name: Upload PDF
+        uses: actions/upload-artifact@v7
+        with:
+          name: student-cv
+          path: build/*.pdf
+          if-no-files-found: error
+          retention-days: 7
