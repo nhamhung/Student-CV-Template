@@ -83,9 +83,10 @@ For a university degree, add a `degree` field and adapt the template to display 
 
 ## Build on GitHub
 
-The included Actions workflow builds the PDF on changes to the template or build
-configuration, on pull requests, or when run manually. Open **Actions → Build CV
-PDF → a successful run → Artifacts → student-cv** to download the PDF.
+The Actions workflow builds the PDF on every branch or tag push, including pushes
+that only change documentation. It also runs on pull requests that change the CV
+or build configuration and can be run manually. Open **Actions → Build CV PDF →
+a successful run → Artifacts → student-cv** to download the PDF.
 
 The workflow uploads an artifact; it does not publish a GitHub Release. Artifacts
 expire after seven days. Generated PDFs, Typst files under `build/`, and local
