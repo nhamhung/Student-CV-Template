@@ -1,5 +1,7 @@
 # Technical Student CV Template
 
+**[Download the latest CV PDF](https://github.com/nhamhung/Student-CV-Template/releases/latest/download/student-cv.pdf)** · [View build runs](https://github.com/nhamhung/Student-CV-Template/actions/workflows/build-pdf.yml)
+
 A RenderCV template for technical students applying to university programmes,
 scholarships, internships, or research opportunities. Edit one YAML file to generate
 a selectable-text PDF with a centered header, consistent entry headings, and
@@ -88,9 +90,11 @@ that only change documentation. It also runs on pull requests that change the CV
 or build configuration and can be run manually. Open **Actions → Build CV PDF →
 a successful run → Artifacts → student-cv** to download the PDF.
 
-The workflow uploads an artifact; it does not publish a GitHub Release. Artifacts
-expire after seven days. Generated PDFs, Typst files under `build/`, and local
-virtual environments are excluded from Git.
+Actions artifacts expire after seven days. The workflow also publishes the PDF
+from the current `main` commit as a GitHub Release asset named `student-cv.pdf`.
+The download link at the top opens the latest published PDF directly. Generated
+PDFs, Typst files under `build/`, and local virtual environments are excluded
+from Git.
 
 ## Sharing your own copy
 

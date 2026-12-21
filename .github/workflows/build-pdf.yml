@@ -36,3 +36,41 @@ jobs:
           path: build/*.pdf
           if-no-files-found: error
           retention-days: 7
+
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: publish-main-cv
+      cancel-in-progress: false
+    steps:
+      - name: Download the build artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: student-cv
+          path: download
+      - name: Publish PDF as the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          main_sha="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')"
+          if [[ "$main_sha" != "$GITHUB_SHA" ]]; then
+            echo "A newer commit is on main. Skipping this release."
+            exit 0
+          fi
+
+          shopt -s nullglob
+          pdfs=(download/*.pdf)
+          if (( ${#pdfs[@]} != 1 )); then
+            echo "Expected exactly one PDF in the build artifact." >&2
+            exit 1
+          fi
+          cp -- "${pdfs[0]}" student-cv.pdf
+
+          gh release create "cv-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" student-cv.pdf \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Student CV PDF (${GITHUB_SHA:0:7})" \
+            --notes "Built from commit $GITHUB_SHA on main."
