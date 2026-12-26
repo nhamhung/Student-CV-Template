@@ -14,10 +14,11 @@ are fictional examples or placeholders. Replace them before submitting a CV.
 
 1. **Plan first.** Follow the [planning skill](.agents/skills/cv-planning/SKILL.md). Review the source material, propose the changes and publication scope, and wait for the user's approval before execution. Include AGENTS.md and .agents/skills when copying this repository.
 2. **Write in English throughout.** Use English for headings, descriptions, event names, award levels, roles and publication details. Translate non-English titles and journal names. Preserve personal names, official identifiers and URLs. Use a verified English title when available, otherwise provide a faithful translation.
-3. **Follow the [reference CV](https://github.com/tuanthanhnguyen/CV).** Start with Engineering Classic, Arial, a centred header, bold institutions and roles, italic programmes, regular locations and right-aligned dates. Keep the 4.15 cm date column as a starting point. Widen it if needed to keep each date range on one line. Keep entries together and headings with their first entry.
-4. **Give each entry substance.** Start bullets with action verbs. Describe the student's own contribution, method or context and documented result. Include verified scale, grade, selection process, competition level or team ranking where useful. Distinguish personal work from team results and selection from participation. Omit invented duties, metrics and filler. Use the reference for style and depth only.
-5. **Separate citations from contributions.** Put the citation in an unbulleted `summary` directly under the co-author heading. Use an English short title linked to an approved source, an italic journal name and concise volume, issue and page details on one line. Use separate bullets for methods, findings and recognition.
-6. **Check the PDF before delivery.** Render, inspect every page and verify the longest dates and citations stay on one line. Check italics, alignment, clipping, page breaks, links, English wording and factual accuracy. Shorten copy before reducing type size. For public copies inspect contact details, PDF links and metadata against the approved disclosure plan.
+3. **Follow the [reference CV](https://github.com/tuanthanhnguyen/CV/blob/main/Nguyen_Tuan_Thanh_CV.yaml).** Start with Engineering Classic, Arial, a centred header, bold institutions and roles, italic programmes, regular locations and right-aligned dates. Keep the 4.15 cm date column as a starting point. Widen it if needed to keep each date range on one line. Keep entries together and headings with their first entry.
+4. **Justify every bullet and main description.** Set `design.typography.alignment: justified` for profiles, entry descriptions, summaries and highlights. Align wrapped lines to both margins and let the final line start at the left without stretching it. Keep continuation lines aligned with the first word after the bullet. Keep headings left-aligned, the header centred and dates right-aligned. Check for excessive gaps and awkward hyphenation in the PDF. Rephrase long clauses or shorten link labels to fix them.
+5. **Give each entry substance.** Start bullets with action verbs. Describe the student's own contribution, method or context and documented result. Include verified scale, grade, selection process, competition level or team ranking where useful. Distinguish personal work from team results and selection from participation. Omit invented duties, metrics and filler. Use the reference for style and depth only.
+6. **Separate citations from contributions.** Put the citation in an unbulleted `summary` directly under the co-author heading. Use an English short title linked to an approved source, an italic journal name and concise volume, issue and page details on one line. Use separate bullets for methods, findings and recognition.
+7. **Check the PDF before delivery.** Render, inspect every page and verify the longest dates and citations stay on one line. Check italics, alignment, clipping, page breaks, links, English wording and factual accuracy. Shorten copy before reducing type size. For public copies inspect contact details, PDF links and metadata against the approved disclosure plan.
 
 ## Quick start
 
@@ -67,6 +68,13 @@ while giving your strongest relevant achievements prominence.
 
 ## Adjust the layout
 
+Use the [reference YAML](https://github.com/tuanthanhnguyen/CV/blob/main/Nguyen_Tuan_Thanh_CV.yaml) as the baseline. Keep these defaults unless the approved layout requires a change.
+
+- Set Arial body text at 10 pt, the name at 30 pt and section titles at 1.4 em. Use 0.65 em line spacing and 0.5 in vertical and 0.55 in horizontal margins.
+- Leave 0.4 cm below the name and contact row, 0.45 cm above section titles and 0.25 cm below. Keep 1 em between entries, 0.1 cm above highlights and 0.12 cm between bullets.
+- Use one date format throughout, such as “Aug 2024 – present”. Keep the institution and role bold, the programme italic and the location in regular type. Use a consistent hanging indent for bullets.
+- Keep the top note off and avoid page breaks inside entries. Inspect the rendered PDF at full size, especially long bullets and the last entry on each page.
+
 The `design` block controls the appearance:
 
 | Setting | Purpose |
@@ -115,7 +123,7 @@ to invited collaborators.
 
 ## Origin and license
 
-Adapted from the layout of [the original CV project](https://github.com/tuanthanhnguyen/CV).
+Adapted from the layout of [the original CV project](https://github.com/tuanthanhnguyen/CV/blob/main/Nguyen_Tuan_Thanh_CV.yaml).
 The original personal CV content and Git history are not included.
 Rendering is provided by [RenderCV](https://github.com/rendercv/rendercv).
 

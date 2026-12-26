@@ -82,7 +82,8 @@ design:
     right_margin: 0.55in
   typography:
     font_family: Arial
-    alignment: left
+    # Justify all bullets and main descriptions. Keep the last line left-aligned.
+    alignment: justified
     line_spacing: 0.65em
     font_size:
       body: 10pt
