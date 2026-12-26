@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 # Fictional example: replace every sample detail with your own information.
+# Follow AGENTS.md and .agents/skills/cv-planning/SKILL.md before editing.
+# Write all content in English. Use the README CV standards and verify the PDF.
 cv:
   name: Your Name
   location: City, Country
@@ -27,6 +29,13 @@ cv:
         date: 2024
         highlights:
           - "Name the awarding organization and explain the basis for selection."
+    # For publications, use a single unbulleted line before action-led highlights.
+    # research_and_publication:
+    #   - name: Co-author, Example Study
+    #     date: 2025
+    #     summary: "[English short title](https://example.com) · *Example Journal*, 4(2), 12–15."
+    #     highlights:
+    #       - Compared two models using the same test data and reported prediction errors.
     engineering_projects:
       - name: Environmental Monitoring Device (Independent Project)
         date: 2025
@@ -91,6 +100,7 @@ design:
   sections:
     space_between_regular_entries: 1em
   entries:
+    # Keep dates such as Aug 2024 – present on one line in the rendered PDF.
     date_and_location_width: 4.15cm
     allow_page_break: false
     highlights:

@@ -10,13 +10,22 @@ separate lines for the school and programme.
 All names, institutions, achievements, projects, dates, and skills in `cv.yaml`
 are fictional examples or placeholders. Replace them before submitting a CV.
 
+## CV standards
+
+1. **Plan first.** Follow the [planning skill](.agents/skills/cv-planning/SKILL.md). Review the source material, propose the changes and publication scope, and wait for the user's approval before execution. Include AGENTS.md and .agents/skills when copying this repository.
+2. **Write in English throughout.** Use English for headings, descriptions, event names, award levels, roles and publication details. Translate non-English titles and journal names. Preserve personal names, official identifiers and URLs. Use a verified English title when available, otherwise provide a faithful translation.
+3. **Follow the [reference CV](https://github.com/tuanthanhnguyen/CV).** Start with Engineering Classic, Arial, a centred header, bold institutions and roles, italic programmes, regular locations and right-aligned dates. Keep the 4.15 cm date column as a starting point. Widen it if needed to keep each date range on one line. Keep entries together and headings with their first entry.
+4. **Give each entry substance.** Start bullets with action verbs. Describe the student's own contribution, method or context and documented result. Include verified scale, grade, selection process, competition level or team ranking where useful. Distinguish personal work from team results and selection from participation. Omit invented duties, metrics and filler. Use the reference for style and depth only.
+5. **Separate citations from contributions.** Put the citation in an unbulleted `summary` directly under the co-author heading. Use an English short title linked to an approved source, an italic journal name and concise volume, issue and page details on one line. Use separate bullets for methods, findings and recognition.
+6. **Check the PDF before delivery.** Render, inspect every page and verify the longest dates and citations stay on one line. Check italics, alignment, clipping, page breaks, links, English wording and factual accuracy. Shorten copy before reducing type size. For public copies inspect contact details, PDF links and metadata against the approved disclosure plan.
+
 ## Quick start
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then:
 
 ```bash
-git clone https://github.com/nhamhung/technical-student-cv-template.git
-cd technical-student-cv-template
+git clone https://github.com/nhamhung/Student-CV-Template.git
+cd Student-CV-Template
 uv sync
 uv run rendercv render cv.yaml \
   --output-folder build \
