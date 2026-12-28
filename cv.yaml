@@ -9,8 +9,9 @@ cv:
   # Optional: add your own international phone number.
   # phone: "+1 202-555-0100"
   sections:
+    # Open with a verified distinction and intended field. Connect it to concrete work.
     profile:
-      - "Engineering student interested in embedded systems and automation, with experience building hardware prototypes and writing software."
+      - "First-prize winner in the Example Science Competition and aspiring electrical engineering student interested in embedded systems. Combines experience building environmental sensors with research on how classrooms warm during the school day."
     education:
       - institution: Example School
         area: Specialized Programme in Physics
@@ -18,60 +19,75 @@ cv:
         end_date: 2026-06
         location: City, Country
         highlights:
-          - "**Academic results:** Add your GPA and grading scale."
-          - "**Relevant coursework:** Physics, mathematics, and computer science."
-    honors_and_awards:
+          - "Earned a **GPA of 9.6/10** in Grade 11."
+          - "Completed advanced coursework in physics, mathematics and computer science."
+    # Keep only supported sections. Start EVERY sentence of every highlight with an action verb.
+    # Include 3–4 highlights per major project, research entry or internship.
+    technical_projects:
+      - name: Classroom Environmental Monitor
+        date: 2025
+        summary: "Independent project | Microcontroller, temperature and humidity sensors | [Documentation](https://example.com/project)"
+        highlights:
+          - Built a battery-powered monitor to record classroom temperature and humidity throughout the day.
+          - Wrote firmware to read both sensors every five minutes. Stored time-stamped readings on a memory card.
+          - Tested the monitor against a reference thermometer and traced unusually high readings to heat from the board.
+          - Moved the sensor away from the board and repeated the test to check the revised design.
+      - name: Sensor Data Analysis Tool
+        date: 2025
+        summary: "Independent project | Python"
+        highlights:
+          - Created a Python script to combine daily measurements from multiple classrooms into one dataset.
+          - Flagged missing observations and duplicate timestamps before calculating hourly averages.
+          - Plotted temperature trends by classroom and marked gaps so readers could identify incomplete records.
+    research_experience:
+      - name: Classroom Temperature and Afternoon Sunlight
+        date: 2025
+        summary: "Co-author | [Classroom temperature study](https://example.com) · *Example Journal*, 4(2), 12–15."
+        highlights:
+          - Collected temperature readings in four classrooms over ten school days to investigate afternoon heating.
+          - Matched rooms by floor and compared hourly readings from east-facing and west-facing classrooms.
+          - Found higher afternoon temperatures in the west-facing rooms. Identified differences in ventilation as a possible explanation.
+          - Presented the findings at the school science fair and recommended a follow-up study with controlled ventilation.
+    industry_experience:
+      - company: Example Electronics Lab
+        position: Test Engineering Intern
+        location: City, Country
+        start_date: 2025-06
+        end_date: 2025-08
+        highlights:
+          - Assembled test circuits and checked sensor boards against the lab’s wiring diagrams.
+          - Investigated intermittent readings by testing each connection and comparing output with a reference board.
+          - Documented the faulty connection and prepared a troubleshooting guide for the next group of interns.
+    # Include 1–2 highlights per honour or award.
+    honours_and_awards:
       - name: First Prize, Example Science Competition
         date: 2025
         highlights:
-          - "Describe the competition level, selection criteria, or verified ranking."
+          - Won first place among 40 school teams for the classroom monitor. Demonstrated the prototype to a panel of science teachers.
       - name: Example Academic Scholarship
         date: 2024
         highlights:
-          - "Name the awarding organization and explain the basis for selection."
-    # For publications, use a single unbulleted line before action-led highlights.
-    # research_and_publication:
-    #   - name: Co-author, Example Study
-    #     date: 2025
-    #     summary: "[English short title](https://example.com) · *Example Journal*, 4(2), 12–15."
-    #     highlights:
-    #       - Compared two models using the same test data and reported prediction errors.
-    engineering_projects:
-      - name: Environmental Monitoring Device (Independent Project)
-        date: 2025
-        highlights:
-          - "Built a microcontroller-based prototype to record temperature and humidity."
-          - "Wrote firmware to read sensor data and tested the prototype under different conditions."
-          - "**Project link:** [Project documentation](https://example.com/project)"
-      - name: Data Analysis Script (Independent Project)
-        date: 2024
-        highlights:
-          - "Created a Python script to process experimental measurements and visualize results."
-          - "Replace these examples with the tools, methods, and outcomes of your own projects."
-    leadership_and_community_engagement:
+          - Received a school scholarship for ranking in the top five in the physics entrance examination.
+    technical_skills:
+      - label: Programming
+        details: Python and C++
+      - label: Electronics
+        details: Microcontrollers, sensor calibration and circuit assembly
+      - label: Data analysis
+        details: Time series visualisation and data validation
+    community_and_activities:
       - company: Example Science Club
         position: Workshop Organizer
         location: City, Country
         date: 2025
         highlights:
-          - "Organized introductory electronics workshops and helped participants build simple circuits."
-          - "Add verified details such as participant numbers, frequency, or your specific responsibilities."
-    extracurricular_activities:
+          - Organised electronics workshops for younger students. Guided participants through assembling and testing a light sensor.
       - company: Example Robotics Club
         position: Member
         start_date: 2024
         end_date: 2025
         highlights:
-          - "Collaborated on a small robotics project and documented testing results."
-    technical_skills:
-      - label: Programming
-        details: "Python, C++ (examples; list only languages you use)."
-      - label: Electronics and Hardware
-        details: "Circuit assembly, soldering, hardware debugging (examples)."
-      - label: Software and Engineering Tools
-        details: "Linux, Git, Arduino IDE (examples; name your actual tools)."
-      - label: Technical Interests
-        details: "Robotics, automation, embedded systems, and hardware–software integration."
+          - Worked with classmates to build a mobile robot and recorded test results for the team.
 design:
   theme: engineeringclassic
   page:
